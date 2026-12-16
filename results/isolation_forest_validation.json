@@ -1,0 +1,21 @@
+{
+    "model": "Custom Isolation Forest",
+    "split": "chronological",
+    "n_estimators": 100,
+    "max_samples": 256,
+    "random_state": 42,
+    "training_seconds": 0.14484119997359812,
+    "validation_scoring_seconds": 7.198321199975908,
+    "validation_metrics": {
+        "threshold": 0.5559137264036442,
+        "precision": 0.042105263157894736,
+        "recall": 0.5,
+        "f1_score": 0.07766990291262135,
+        "roc_auc": 0.9369351760392427,
+        "average_precision": 0.02856735613521426,
+        "true_negatives": 42028,
+        "false_positives": 637,
+        "false_negatives": 28,
+        "true_positives": 28
+    }
+}

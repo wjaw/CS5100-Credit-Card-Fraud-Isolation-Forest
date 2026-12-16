@@ -1,0 +1,82 @@
+{
+    "split": "chronological",
+    "test_transactions": 42722,
+    "test_frauds": 52,
+    "random_ranking_baseline_ap": 0.0012171714807359207,
+    "models": {
+        "Isolation Forest": {
+            "configuration": {
+                "model": "Isolation Forest",
+                "include_time": true,
+                "parameter": 256,
+                "input_features": 30,
+                "random_state": 42,
+                "training_seconds": 0.08064080000622198,
+                "scoring_seconds": 4.06737570000405,
+                "metrics": {
+                    "threshold": 0.5559137264036442,
+                    "precision": 0.042105263157894736,
+                    "recall": 0.5,
+                    "f1_score": 0.07766990291262135,
+                    "roc_auc": 0.9369351760392427,
+                    "average_precision": 0.02856735613521426,
+                    "true_negatives": 42028,
+                    "false_positives": 637,
+                    "false_negatives": 28,
+                    "true_positives": 28
+                }
+            },
+            "training_seconds": 0.08342980001179967,
+            "test_scoring_seconds": 4.116930600008345,
+            "test_metrics": {
+                "threshold": 0.5559137264036442,
+                "precision": 0.06053811659192825,
+                "recall": 0.5192307692307693,
+                "f1_score": 0.10843373493975904,
+                "roc_auc": 0.927794703538786,
+                "average_precision": 0.038192842151117894,
+                "true_negatives": 42251,
+                "false_positives": 419,
+                "false_negatives": 25,
+                "true_positives": 27
+            }
+        },
+        "Autoencoder": {
+            "configuration": {
+                "model": "Autoencoder",
+                "include_time": false,
+                "parameter": 4,
+                "input_features": 29,
+                "random_state": 42,
+                "training_seconds": 3.2976109000010183,
+                "scoring_seconds": 0.01643760000297334,
+                "metrics": {
+                    "threshold": 4.487079139571571,
+                    "precision": 0.04961832061068702,
+                    "recall": 0.23214285714285715,
+                    "f1_score": 0.08176100628930817,
+                    "roc_auc": 0.947827761129062,
+                    "average_precision": 0.0295042878105102,
+                    "true_negatives": 42416,
+                    "false_positives": 249,
+                    "false_negatives": 43,
+                    "true_positives": 13
+                }
+            },
+            "training_seconds": 3.3731818000087515,
+            "test_scoring_seconds": 0.01633159999619238,
+            "test_metrics": {
+                "threshold": 4.487079139571571,
+                "precision": 0.09836065573770492,
+                "recall": 0.34615384615384615,
+                "f1_score": 0.15319148936170213,
+                "roc_auc": 0.9283147951181698,
+                "average_precision": 0.042687135301730766,
+                "true_negatives": 42505,
+                "false_positives": 165,
+                "false_negatives": 34,
+                "true_positives": 18
+            }
+        }
+    }
+}

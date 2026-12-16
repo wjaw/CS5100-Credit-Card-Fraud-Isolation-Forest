@@ -1,0 +1,218 @@
+{
+    "split": "chronological",
+    "selection_metric": "average_precision",
+    "experiments": [
+        {
+            "model": "Autoencoder",
+            "include_time": false,
+            "parameter": 4,
+            "input_features": 29,
+            "random_state": 42,
+            "training_seconds": 3.2976109000010183,
+            "scoring_seconds": 0.01643760000297334,
+            "metrics": {
+                "threshold": 4.487079139571571,
+                "precision": 0.04961832061068702,
+                "recall": 0.23214285714285715,
+                "f1_score": 0.08176100628930817,
+                "roc_auc": 0.947827761129062,
+                "average_precision": 0.0295042878105102,
+                "true_negatives": 42416,
+                "false_positives": 249,
+                "false_negatives": 43,
+                "true_positives": 13
+            }
+        },
+        {
+            "model": "Isolation Forest",
+            "include_time": true,
+            "parameter": 256,
+            "input_features": 30,
+            "random_state": 42,
+            "training_seconds": 0.08064080000622198,
+            "scoring_seconds": 4.06737570000405,
+            "metrics": {
+                "threshold": 0.5559137264036442,
+                "precision": 0.042105263157894736,
+                "recall": 0.5,
+                "f1_score": 0.07766990291262135,
+                "roc_auc": 0.9369351760392427,
+                "average_precision": 0.02856735613521426,
+                "true_negatives": 42028,
+                "false_positives": 637,
+                "false_negatives": 28,
+                "true_positives": 28
+            }
+        },
+        {
+            "model": "Isolation Forest",
+            "include_time": false,
+            "parameter": 512,
+            "input_features": 29,
+            "random_state": 42,
+            "training_seconds": 0.14097269999911077,
+            "scoring_seconds": 4.480322400006116,
+            "metrics": {
+                "threshold": 0.5182593314829528,
+                "precision": 0.03858875413450937,
+                "recall": 0.625,
+                "f1_score": 0.07268951194184839,
+                "roc_auc": 0.9419815506186068,
+                "average_precision": 0.027045510991449497,
+                "true_negatives": 41793,
+                "false_positives": 872,
+                "false_negatives": 21,
+                "true_positives": 35
+            }
+        },
+        {
+            "model": "Autoencoder",
+            "include_time": false,
+            "parameter": 8,
+            "input_features": 29,
+            "random_state": 42,
+            "training_seconds": 3.4021925999986706,
+            "scoring_seconds": 0.0174029000045266,
+            "metrics": {
+                "threshold": 4.381991608024892,
+                "precision": 0.0423728813559322,
+                "recall": 0.17857142857142858,
+                "f1_score": 0.0684931506849315,
+                "roc_auc": 0.9394619209455727,
+                "average_precision": 0.025278363165906415,
+                "true_negatives": 42439,
+                "false_positives": 226,
+                "false_negatives": 46,
+                "true_positives": 10
+            }
+        },
+        {
+            "model": "Isolation Forest",
+            "include_time": true,
+            "parameter": 512,
+            "input_features": 30,
+            "random_state": 42,
+            "training_seconds": 0.12788189999992028,
+            "scoring_seconds": 4.464391400004388,
+            "metrics": {
+                "threshold": 0.525981380486216,
+                "precision": 0.03319502074688797,
+                "recall": 0.5714285714285714,
+                "f1_score": 0.06274509803921569,
+                "roc_auc": 0.9297387453750983,
+                "average_precision": 0.022386479102119567,
+                "true_negatives": 41733,
+                "false_positives": 932,
+                "false_negatives": 24,
+                "true_positives": 32
+            }
+        },
+        {
+            "model": "Isolation Forest",
+            "include_time": false,
+            "parameter": 256,
+            "input_features": 29,
+            "random_state": 42,
+            "training_seconds": 0.07998380000935867,
+            "scoring_seconds": 4.05141200000071,
+            "metrics": {
+                "threshold": 0.5487318989072759,
+                "precision": 0.032138442521631644,
+                "recall": 0.4642857142857143,
+                "f1_score": 0.06011560693641618,
+                "roc_auc": 0.9327936917178685,
+                "average_precision": 0.02195890788127977,
+                "true_negatives": 41882,
+                "false_positives": 783,
+                "false_negatives": 30,
+                "true_positives": 26
+            }
+        },
+        {
+            "model": "Autoencoder",
+            "include_time": true,
+            "parameter": 4,
+            "input_features": 30,
+            "random_state": 42,
+            "training_seconds": 3.4553749000042444,
+            "scoring_seconds": 0.016959600005066022,
+            "metrics": {
+                "threshold": 1.8808852730959535,
+                "precision": 0.02666666666666667,
+                "recall": 0.6785714285714286,
+                "f1_score": 0.05131667792032411,
+                "roc_auc": 0.940127823073446,
+                "average_precision": 0.019842978299661335,
+                "true_negatives": 41278,
+                "false_positives": 1387,
+                "false_negatives": 18,
+                "true_positives": 38
+            }
+        },
+        {
+            "model": "Autoencoder",
+            "include_time": true,
+            "parameter": 8,
+            "input_features": 30,
+            "random_state": 42,
+            "training_seconds": 3.459015400003409,
+            "scoring_seconds": 0.018512199996621348,
+            "metrics": {
+                "threshold": 2.0799862389581545,
+                "precision": 0.025787965616045846,
+                "recall": 0.32142857142857145,
+                "f1_score": 0.04774535809018567,
+                "roc_auc": 0.9233208049421574,
+                "average_precision": 0.017192050982668638,
+                "true_negatives": 41985,
+                "false_positives": 680,
+                "false_negatives": 38,
+                "true_positives": 18
+            }
+        }
+    ],
+    "best_models": {
+        "Isolation Forest": {
+            "model": "Isolation Forest",
+            "include_time": true,
+            "parameter": 256,
+            "input_features": 30,
+            "random_state": 42,
+            "training_seconds": 0.08064080000622198,
+            "scoring_seconds": 4.06737570000405,
+            "metrics": {
+                "threshold": 0.5559137264036442,
+                "precision": 0.042105263157894736,
+                "recall": 0.5,
+                "f1_score": 0.07766990291262135,
+                "roc_auc": 0.9369351760392427,
+                "average_precision": 0.02856735613521426,
+                "true_negatives": 42028,
+                "false_positives": 637,
+                "false_negatives": 28,
+                "true_positives": 28
+            }
+        },
+        "Autoencoder": {
+            "model": "Autoencoder",
+            "include_time": false,
+            "parameter": 4,
+            "input_features": 29,
+            "random_state": 42,
+            "training_seconds": 3.2976109000010183,
+            "scoring_seconds": 0.01643760000297334,
+            "metrics": {
+                "threshold": 4.487079139571571,
+                "precision": 0.04961832061068702,
+                "recall": 0.23214285714285715,
+                "f1_score": 0.08176100628930817,
+                "roc_auc": 0.947827761129062,
+                "average_precision": 0.0295042878105102,
+                "true_negatives": 42416,
+                "false_positives": 249,
+                "false_negatives": 43,
+                "true_positives": 13
+            }
+        }
+    }
+}
